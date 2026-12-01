@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Aurelia Campus | Smart Campus Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Aurelia Campus home">
+        <span class="brand-mark">A</span>
+        <span><strong>AURELIA</strong><small>SMART CAMPUS</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#clubs">Clubs</a>
+        <a href="#services">Services</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button"
+              aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="toggle-icon" aria-hidden="true">◐</span>
+        <span class="toggle-label">Dark mode</span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">TUESDAY · CAMPUS OVERVIEW</p>
+          <h1>Your campus, <em>in sync.</em></h1>
+          <p class="intro">A clear view of what is happening, what is next, and where to go.</p>
+        </div>
+        <div class="date-chip"><span class="live-dot"></span> CAMPUS LIVE</div>
+      </section>
+
+      <section class="dashboard-grid" aria-label="Campus information">
+        <article class="info-card event-card" id="events">
+          <div class="card-top"><span class="card-icon">✦</span><span class="tag">UP NEXT</span></div>
+          <p class="card-kicker">CAMPUS EVENTS</p>
+          <h2>Design Futures<br>Showcase</h2>
+          <p class="card-copy">Student projects, prototypes and ideas in one creative space.</p>
+          <div class="card-foot"><span>Auditorium · 10:30 AM</span><span class="arrow">↗</span></div>
+        </article>
+
+        <article class="info-card club-card" id="clubs">
+          <div class="card-top"><span class="card-icon">◎</span><span class="tag">JOIN IN</span></div>
+          <p class="card-kicker">STUDENT CLUBS</p>
+          <h2>Find your<br>people.</h2>
+          <p class="card-copy">Explore coding, photography, robotics and culture communities.</p>
+          <div class="card-foot"><span>12 active communities</span><span class="arrow">↗</span></div>
+        </article>
+
+        <article class="info-card notice-card">
+          <div class="card-top"><span class="card-icon">▤</span><span class="tag">IMPORTANT</span></div>
+          <p class="card-kicker">ANNOUNCEMENTS</p>
+          <h2>Semester<br>registration</h2>
+          <p class="card-copy">Course preference submission closes this Friday. Review your selections.</p>
+          <div class="card-foot"><span>Deadline · Friday</span><span class="arrow">↗</span></div>
+        </article>
+
+        <article class="info-card service-card" id="services">
+          <div class="card-top"><span class="card-icon">⌂</span><span class="tag">AVAILABLE</span></div>
+          <p class="card-kicker">CAMPUS SERVICES</p>
+          <h2>Help is<br>close by.</h2>
+          <p class="card-copy">Find library hours, transport updates and student support.</p>
+          <div class="card-foot"><span>Explore campus services</span><span class="arrow">↗</span></div>
+        </article>
+      </section>
+
+      <section class="bottom-note">
+        <span class="note-symbol">✳</span>
+        <p><strong>Make today count.</strong> Your campus updates are collected here so you can focus on what matters.</p>
+      </section>
+    </main>
+    <footer> AURELIA CAMPUS <span>·</span> CONNECTED LEARNING, THOUGHTFULLY DESIGNED</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
